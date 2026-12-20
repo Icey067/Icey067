@@ -132,7 +132,7 @@ I contribute to open-source projects involving backend engineering, performance 
 | [SIH26 Prototype #3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Concurrent telemetry collection using asyncio | 🟣 Merged |
 | [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4) | SQLAlchemy query optimization and batch loading | 🟣 Merged |
 | [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Control-flow graph exception suppression with 71 regression cases | 🟢 Submitted |
-| [Smart Link Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) | API input validation and eight regression tests | 🟢 Submitted |
+| [Smart Link Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) | Flask API input validation and eight regression tests | 🟣 Merged |
 
 [**View contribution history →**](https://icey-portfolio.vercel.app/opensource)
 
