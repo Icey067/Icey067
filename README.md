@@ -129,6 +129,8 @@ I contribute to open-source projects involving backend engineering, performance 
 
 | Repository | Contribution | Status |
 |:---|:---|:---:|
+| [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved lead data on partial CSV imports and blocked Unicode and Punycode variants of restricted domains. Added 15 regression tests. | 🟣 Merged |
+| [Smart Link Intelligence #144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Corrected revenue chart ordering, aligned growth data by date and handled missing totals. Added 10 regression tests. | 🟣 Merged |
 | [SIH26 Prototype #3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Concurrent telemetry collection using asyncio | 🟣 Merged |
 | [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4) | SQLAlchemy query optimization and batch loading | 🟣 Merged |
 | [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Modeled `contextlib.suppress` in Python control-flow graphs with 131 regression cases | 🟣 Merged |
