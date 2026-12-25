@@ -33,7 +33,7 @@ Open to **Summer 2027 and remote software engineering, backend, AI/ML and MLOps 
 | [Smart-Link-Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104), [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Hardened Flask JSON/ID validation and fixed chart date alignment and null aggregates; eight and ten regression tests reported respectively. |
 | [Zor #27](https://github.com/ishaanvaish06/Zor/pull/27) | Fixed WebAssembly typed-array view handling and promise rejection propagation; four regression tests reported. |
 | [ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7) | Fixed HTTP 400 validation and per-request Gemini BYOK key handling; seven regression tests reported. |
-| [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Removed an ORM N+1 loading pattern and parallelized independent telemetry collection. |
+| [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) | Removed an ORM N+1 loading pattern and parallelized independent telemetry collection. |
 
 Each link is an upstream PR verified as merged. Test counts are from the PR verification reports, not independently rerun benchmarks.
 
