@@ -23,19 +23,21 @@ Open to **Summer 2027 and remote software engineering, backend, AI/ML and MLOps 
 
 ## Selected merged upstream contributions
 
+[14 merged pull requests](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) across 11 external repositories. I count the two overlapping SIH26 telemetry PRs once, for 13 distinct changes including documentation.
+
 | Contribution | Engineering change and testing evidence |
 | --- | --- |
-| [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Modelled `contextlib.suppress` in static control-flow graphs with import-provenance and conservative fallback; 131 regression cases reported. |
-| [DineOS #93](https://github.com/bhav-17/DineOS/pull/93) | Added owner-only, tenant-scoped staff audit-log access with API, RLS policy and UI; 20 targeted unit/integration tests reported. |
-| [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved lead data on partial CSV imports, enforced tenant-specific blocked domains, and added nine regression tests. |
-| [fullstack-audit-skill #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86) | Hardened multiline frontmatter parsing, packaging consistency, SARIF and local-link validation; 32 regression cases reported. |
-| [MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74) | Added leading/trailing audio-silence detection with configurable threshold and backward-compatible metrics; 30 new test cases reported. |
-| [Smart-Link-Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104), [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Hardened Flask JSON/ID validation and fixed chart date alignment and null aggregates; eight and ten regression tests reported respectively. |
-| [Zor #27](https://github.com/ishaanvaish06/Zor/pull/27) | Fixed WebAssembly typed-array view handling and promise rejection propagation; four regression tests reported. |
-| [ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7) | Fixed HTTP 400 validation and per-request Gemini BYOK key handling; seven regression tests reported. |
+| [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Modelled `contextlib.suppress` in static control-flow graphs with import-provenance and conservative fallback; 131 regression cases. |
+| [DineOS #93](https://github.com/bhav-17/DineOS/pull/93) | Added owner-only, tenant-scoped staff audit-log access with API, RLS policy and UI; 16 unit tests and 5 API integration tests. |
+| [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved lead data on partial CSV imports, enforced tenant-specific blocked domains, and added 15 regression tests. |
+| [fullstack-audit-skill #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86) | Hardened multiline frontmatter parsing, packaging consistency, SARIF and local-link validation; 32 regression cases. |
+| [MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74) | Added leading/trailing audio-silence detection with configurable threshold and backward-compatible metrics; 30 new test cases. |
+| [Smart-Link-Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104), [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Hardened Flask JSON/ID validation and fixed chart date alignment and null aggregates; eight and ten regression tests respectively. |
+| [Zor #27](https://github.com/ishaanvaish06/Zor/pull/27) | Fixed WebAssembly typed-array view handling and promise rejection propagation; four regression tests. |
+| [ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7) | Fixed HTTP 400 validation and per-request Gemini BYOK key handling; seven regression tests. |
 | [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) | Removed an ORM N+1 loading pattern and parallelized independent telemetry collection. |
 
-Each link is an upstream PR verified as merged. Test counts are from the PR verification reports, not independently rerun benchmarks.
+Test counts reflect cases in the merged code, including parameterized tests.
 
 ## Technical skills
 
