@@ -1,195 +1,55 @@
-<div align="center">
+# Aaditya Nath
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:38BDF8&height=220&section=header&text=Aaditya%20Nath&fontSize=52&fontColor=E6EDF7&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20ML%20Systems%20%7C%20Backend&descAlignY=60&descSize=17" alt="Aaditya Nath — Software Engineer | ML Systems | Backend" />
+**Backend engineering · ML systems · Applied AI · Open-source software**
 
-**Building real-time ML systems, backend infrastructure and native Android applications.**
+I’m a B.Tech student at SRM University Delhi-NCR building software at the intersection of machine learning and dependable backend systems. I work on model serving, asynchronous APIs, data pipelines, static analysis and developer tooling, with an emphasis on correctness, regression testing and observability.
 
-📍 New Delhi, India &nbsp;·&nbsp; 🎓 SRM University &nbsp;·&nbsp; 🟢 Open to internships
+Open to **Summer 2027 and remote software engineering, backend, AI/ML and MLOps internships**, and open-source programs including GSoC.
 
-<br>
+[Portfolio](https://icey-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/icey07/) · [Email](mailto:aaditya006nath@gmail.com) · [Resume](https://icey-portfolio.vercel.app/Aaditya-Nath-Resume.pdf)
 
-<a href="https://icey-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=7DD3FC" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/icey07/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:aaditya006nath@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
-</a>
-<a href="https://icey-portfolio.vercel.app/Aaditya-Nath-Resume.pdf">
-  <img src="https://img.shields.io/badge/Resume-0B1120?style=for-the-badge&logo=googledocs&logoColor=7DD3FC" alt="Resume"/>
-</a>
+## Selected engineering projects
 
-</div>
+| Project | Engineering focus |
+| --- | --- |
+| [Sentinel](https://github.com/Icey067/realtime-mlops-anomaly-detection) | Real-time anomaly detection: PyTorch autoencoder, ONNX Runtime INT8 inference, asynchronous FastAPI service, Redis Streams, drift monitoring and observability. |
+| [TrackShift](https://github.com/Icey067/TrackShiftPrototype) | Motorsport analytics: lap-time modelling, tyre degradation and pit-window estimation. |
+| [Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype) | Race-radio analysis using audio features, Gemini and simulated telemetry. |
+| [Lumina](https://github.com/Icey067/Lumina) | Campus lost-and-found platform combining image-based matching, Firebase and location mapping. |
+| [SkillScopia](https://github.com/Icey067/SkillScopia-Automated-ATS-Interview-Prep-System) | Local AI interview practice with FastAPI, Ollama, PostgreSQL and streamed feedback. |
+| [Clipclean](https://github.com/Icey067/Clipclean) | Local-only Python desktop text-processing utility preserving document structure. |
 
-<br>
+**Sentinel evaluation:** The project documents a local HTTP load test of 542.8 requests/s and 2.09 ms p95 latency, alongside separate model evaluation (ROC-AUC 0.9377, recall 80.69%). These are local benchmark results, not production guarantees. [Read the methodology and limitations](https://github.com/Icey067/realtime-mlops-anomaly-detection).
 
-## 👋 About Me
+## Selected merged upstream contributions
 
-I'm **Aaditya (Icey)**, a Computer Science student specializing in Artificial Intelligence and Data Science at SRM University, Delhi-NCR.
+| Contribution | Engineering change and testing evidence |
+| --- | --- |
+| [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Modelled `contextlib.suppress` in static control-flow graphs with import-provenance and conservative fallback; 131 regression cases reported. |
+| [DineOS #93](https://github.com/bhav-17/DineOS/pull/93) | Added owner-only, tenant-scoped staff audit-log access with API, RLS policy and UI; 20 targeted unit/integration tests reported. |
+| [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved lead data on partial CSV imports, enforced tenant-specific blocked domains, and added nine regression tests. |
+| [fullstack-audit-skill #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86) | Hardened multiline frontmatter parsing, packaging consistency, SARIF and local-link validation; 32 regression cases reported. |
+| [MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74) | Added leading/trailing audio-silence detection with configurable threshold and backward-compatible metrics; 30 new test cases reported. |
+| [Smart-Link-Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104), [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Hardened Flask JSON/ID validation and fixed chart date alignment and null aggregates; eight and ten regression tests reported respectively. |
+| [Zor #27](https://github.com/ishaanvaish06/Zor/pull/27) | Fixed WebAssembly typed-array view handling and promise rejection propagation; four regression tests reported. |
+| [ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7) | Fixed HTTP 400 validation and per-request Gemini BYOK key handling; seven regression tests reported. |
+| [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Removed an ORM N+1 loading pattern and parallelized independent telemetry collection. |
 
-I'm interested in what happens beyond training a machine learning model — serving predictions, reducing latency, processing streaming data and monitoring systems.
+Each link is an upstream PR verified as merged. Test counts are from the PR verification reports, not independently rerun benchmarks.
 
-- 🔭 Currently working on **ML infrastructure and backend engineering**
-- 🌱 Exploring **distributed systems, MLOps and system design**
-- 🤝 Contributing to **open-source software**
-- 🏎️ Interested in **motorsport analytics and race engineering**
+## Technical skills
 
-<br>
+- **Languages:** Python, TypeScript, JavaScript, Kotlin
+- **Backend and data:** FastAPI, Flask, Django, Node.js, REST APIs, WebSockets, PostgreSQL, SQLite, Redis, SQLAlchemy
+- **ML and applied AI:** PyTorch, ONNX Runtime, MLflow, OpenCV, MediaPipe, Librosa, Ollama, Gemini API
+- **Engineering tooling:** Git, GitHub Actions, Docker, Linux, pytest, Prometheus, Grafana
+- **Frontend and mobile:** React, Next.js, Android SDK, Jetpack Compose
 
-## ⚡ Flagship Project
+## Achievements & development focus
 
-### [Sentinel — Real-Time ML Anomaly Detection](https://github.com/Icey067/realtime-mlops-anomaly-detection)
+- **1st place**, GDG TechSprint 2026 — Team EDTA, [Lumina](https://github.com/Icey067/Lumina).
+- **4th place**, AI Race Month GrandPrix Finals — Team EDTA, [Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype).
 
-A real-time financial anomaly detection system combining deep learning, low-latency inference, streaming infrastructure and automated model monitoring.
+Currently developing deeper skills in backend architecture, distributed systems, model deployment, testing and monitoring. I’m interested in engineering work where reliability matters as much as functionality.
 
-<div align="center">
-
-| Throughput | P95 Latency | ROC-AUC | Recall |
-|:----------:|:-----------:|:-------:|:------:|
-| **542.8 RPS** | **2.09 ms** | **0.9377** | **80.69%** |
-
-<sub>Local HTTP load-test results and separate model evaluation. Methodology, precision-recall trade-offs and limitations are documented in the case study.</sub>
-
-</div>
-
-#### Engineering Highlights
-
-- PyTorch autoencoder optimized through ONNX Runtime INT8 quantization.
-- Asynchronous FastAPI inference service.
-- Redis Streams ingestion with consumer groups and dead-letter handling.
-- Statistical drift monitoring and automated retraining.
-- Observability through Prometheus and Grafana.
-
-`Python` `PyTorch` `ONNX Runtime` `FastAPI` `Redis` `MLflow` `Docker`
-
-[**Source Code ↗**](https://github.com/Icey067/realtime-mlops-anomaly-detection) &nbsp; · &nbsp; [**Interactive Architecture & Case Study ↗**](https://icey-portfolio.vercel.app/projects/sentinel)
-
-<br>
-
-## 🏅 Achievements
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🥇 1st Place
-
-**GDG TechSprint 2026**
-
-Google Developer Groups On Campus  
-SRM University, Delhi-NCR
-
-Built Lumina with Team EDTA, an AI-assisted campus lost-and-found platform integrating image analysis and geospatial mapping.
-
-[View Project →](https://icey-portfolio.vercel.app/projects/lumina)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏁 4th Place
-
-**AI Race Month — GrandPrix Finals**
-
-1,500+ registrations · 200+ judged teams · 15 finalists
-
-Built Silent Co-Driver with Team EDTA, combining driver radio analysis, digital signal processing and simulated race telemetry.
-
-[View Project →](https://icey-portfolio.vercel.app/projects/silent-co-driver)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🚀 Selected Projects
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| 🏎️ **[Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype)** | AI-assisted motorsport telemetry and driver radio analysis. | Python, Gemini, Node.js, React |
-| 🏆 **[Lumina](https://github.com/Icey067/Lumina)** | AI-powered campus lost-and-found platform with intelligent matching. | TypeScript, Firebase, Gemini |
-| 📊 **[TrackShift](https://icey-portfolio.vercel.app/projects/trackshift)** | Motorsport analytics, tire degradation modelling and pit-window prediction. | Python, FastF1, FastAPI |
-| 🧠 **[SkillScopia](https://icey-portfolio.vercel.app/projects/skillscopia)** | Career preparation platform with local LLM resume analysis. | Python, Ollama, PostgreSQL |
-| 🎮 **[KOrunner](https://github.com/Icey067/KOrunner-Android)** | Native Android game with custom physics and collision detection. | Kotlin, Android SDK |
-| 👁️ **[Focus Monitor](https://github.com/Icey067/Focus-Monitor)** | Real-time computer vision prototype for estimating attention. | Python, OpenCV, MediaPipe |
-
-<div align="center">
-
-[**Explore all projects →**](https://icey-portfolio.vercel.app/projects)
-
-</div>
-
-<br>
-
-## 🌍 Open Source Contributions
-
-I contribute to open-source projects involving backend engineering, performance optimization, static analysis and testing.
-
-| Repository | Contribution | Status |
-|:---|:---|:---:|
-| [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved lead data on partial CSV imports and blocked Unicode and Punycode variants of restricted domains. Added 15 regression tests. | 🟣 Merged |
-| [Smart Link Intelligence #144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Corrected revenue chart ordering, aligned growth data by date and handled missing totals. Added 10 regression tests. | 🟣 Merged |
-| [SIH26 Prototype #3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Concurrent telemetry collection using asyncio | 🟣 Merged |
-| [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4) | SQLAlchemy query optimization and batch loading | 🟣 Merged |
-| [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Modeled `contextlib.suppress` in Python control-flow graphs with 131 regression cases | 🟣 Merged |
-| [Smart Link Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) | Flask API input validation and eight regression tests | 🟣 Merged |
-
-[**View contribution history →**](https://icey-portfolio.vercel.app/opensource)
-
-<br>
-
-## 🛠️ Technical Stack
-
-**Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,kotlin,ts,js,bash,react,nextjs&theme=dark" height="42" alt="Python, C++, Kotlin, TypeScript, JavaScript, Bash, React, Next.js" />
-
-**Machine Learning & AI**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" height="42" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
-
-`ONNX Runtime` `MLflow` `MediaPipe` `Librosa` `Gemini API`
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,redis,postgres,mongodb,firebase&theme=dark" height="42" alt="FastAPI, Flask, Node.js, Express, Redis, PostgreSQL, MongoDB, Firebase" />
-
-**Infrastructure & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,gcp,grafana,prometheus&theme=dark" height="42" alt="Docker, Git, GitHub, GitHub Actions, Linux, GCP, Grafana, Prometheus" />
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=tailwind,html,css,androidstudio&theme=dark" height="42" alt="Tailwind CSS, HTML, CSS, Android Studio" />
-
-`Jetpack Compose` `Android SDK` `REST APIs` `WebSockets`
-
-<br>
-
-<div align="center">
-
-## 🤝 Let's Connect
-
-I'm open to **software engineering and machine learning internships**, open-source collaborations and interesting engineering challenges.
-
-<br>
-
-<a href="https://icey-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit_My_Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=7DD3FC" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/icey07/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:aaditya006nath@gmail.com">
-  <img src="https://img.shields.io/badge/Get_In_Touch-0B1120?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
-</a>
-
-<br><br>
-
-**New Delhi, India 🇮🇳**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:38BDF8&height=120&section=footer" alt="Footer"/>
-
-</div>
+[Explore engineering case studies](https://icey-portfolio.vercel.app/projects) · [GitHub contribution search](https://github.com/pulls?q=is%3Apr+author%3AIcey067)
