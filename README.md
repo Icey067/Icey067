@@ -126,7 +126,7 @@ Built Silent Co-Driver with Team EDTA, combining driver radio analysis, digital 
 
 ## 🌍 Open Source Contributions
 
-[14 merged pull requests](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) across 11 external repositories. I count the two overlapping SIH26 telemetry PRs once, for 13 distinct changes including documentation.
+**14 merged external pull requests across 11 repositories** (13 distinct changes, including documentation). [GitHub's complete merged PR history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) includes the two merged PRs in my own portfolio repository as well. The two overlapping SIH26 telemetry PRs are counted as one distinct change. Verified December 26, 2026.
 
 | Repository | Contribution | Status |
 |:---|:---|:---:|
@@ -138,7 +138,9 @@ Built Silent Co-Driver with Team EDTA, combining driver radio analysis, digital 
 | [Smart-Link-Intelligence #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104), [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Hardened Flask JSON/ID validation and fixed chart date alignment and null aggregates; eight and ten regression tests respectively. | 🟣 Merged |
 | [Zor #27](https://github.com/ishaanvaish06/Zor/pull/27) | Fixed WebAssembly typed-array view handling and promise rejection propagation; four regression tests. | 🟣 Merged |
 | [ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7) | Fixed HTTP 400 validation and per-request Gemini BYOK key handling; seven regression tests. | 🟣 Merged |
-| [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) | Removed an ORM N+1 loading pattern and parallelized independent telemetry collection. | 🟣 Merged |
+| [SIH26 Prototype #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [#3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Removed an ORM N+1 loading pattern and parallelized independent telemetry collection; #3 reapplied #1's overlapping change. | 🟣 Merged |
+| [Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1) | Documented installation, dataset capture and the recognition workflow. | 🟣 Merged |
+| [Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1) | Improved game UI alignment and added setup documentation. | 🟣 Merged |
 
 Test counts reflect cases in the merged code, including parameterized tests.
 
