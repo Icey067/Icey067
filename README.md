@@ -13,11 +13,11 @@ I'm **Aaditya**, a computer science student at SRM University, Delhi-NCR, gradua
 
 ### [Sentinel](https://github.com/Icey067/realtime-mlops-anomaly-detection) · Transaction anomaly detection
 
-I trained a PyTorch autoencoder and served the quantized model through FastAPI and ONNX Runtime. A Redis Streams consumer checks incoming events, isolates malformed messages and monitors feature drift.
+I trained a PyTorch autoencoder on 199,020 normal card transactions and served it with FastAPI and ONNX Runtime. A Redis Streams consumer validates events and triggers retraining on drift. A validation gate rejects models with higher error.
 
-<picture><source media="(max-width: 760px)" srcset="./assets/metrics-sm.svg"><img src="./assets/metrics.svg" width="100%" alt="Local load test of 542.8 requests per second at 2.09 ms p95 latency. Held-out ROC-AUC 0.9377, recall 80.69%, precision 25.73%."></picture>
+<picture><source media="(max-width: 760px)" srcset="./assets/metrics-sm.svg"><img src="./assets/metrics.svg" width="100%" alt="Local single-worker load test with 10 concurrent users and no failures. 1,982 requests per second at 3 ms p95 latency. Held-out ROC-AUC 0.94, recall 81.7%, precision 32.1%."></picture>
 
-At this threshold, Sentinel caught about **81% of fraud cases**. Only **one in four alerts** corresponded to fraud, so reducing false positives is the next challenge. [Explore the evaluation and architecture →](https://icey-portfolio.vercel.app/projects/sentinel)
+On a test set of 42,648 normal and 492 fraudulent transactions, Sentinel caught **402 of 492 fraud cases**. About **one in three alerts** was a true positive. In a local test with **10 concurrent users and one worker**, Sentinel handled **1,982 req/s** with no failures. [Explore the evaluation and architecture →](https://icey-portfolio.vercel.app/projects/sentinel)
 
 ### [Lumina](https://github.com/Icey067/Lumina) · Campus lost and found
 
@@ -27,7 +27,7 @@ My teammates and I built Lumina to match lost items with reports using photos, d
 
 ### [Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype) · Motorsport analytics
 
-Our [pit-wall prototype](https://icey-portfolio.vercel.app/projects/silent-co-driver) combines race radio, Gemini analysis and simulated telemetry. Team EDTA placed **4th among 15 finalists** at the AI Race Month GrandPrix Finals after a qualifying round with over 200 teams judged.
+I built the Express backend, Librosa audio processing and Gemini integration for our [pit-wall prototype](https://icey-portfolio.vercel.app/projects/silent-co-driver). It combines energy and pitch variation with Gemini audio analysis to estimate driver stress experimentally and suggest tactics. Team EDTA placed **4th among 15 finalists** at the AI Race Month GrandPrix Finals after a qualifying round with over 200 teams judged.
 
 <details>
 <summary><strong>Five more projects</strong> · TrackShift, SkillScopia, Clipclean, KOrunner and Focus Monitor</summary>
@@ -44,7 +44,7 @@ Our [pit-wall prototype](https://icey-portfolio.vercel.app/projects/silent-co-dr
 
 ## `~/` Open source
 
-<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="15 merged pull requests in 12 external repositories as of December 27, 2026. One mint square per merged PR."></picture></a>
+<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="14 merged changes across 12 external repositories as of December 27, 2026. One mint square per merged change."></picture></a>
 
 **[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) · Concurrent writes**<br>
 A failed update could erase a teacher’s schedule. I validated replacements before saving, wrapped writes in a MongoDB transaction and serialized updates for each teacher. Eight tests cover rollback and concurrency.
@@ -56,7 +56,7 @@ I updated the analyzer to track exceptions and failed assertions through `contex
 I built a staff activity log with PostgreSQL row-level security to keep each restaurant’s records separate. I added 16 unit tests and 5 API integration tests.
 
 <details>
-<summary><strong>View the other 12 merged pull requests</strong></summary>
+<summary><strong>View the other 11 merged changes</strong></summary>
 
 - **[LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902)** · Preserved stored fields on partial CSV re-imports and enforced each organization's domain blocklist. Added 15 tests.
 - **[Smart Link #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) and [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144)** · Validated Flask request bodies and IDs, then aligned chart dates and handled missing totals. Added 8 and 10 tests respectively.
@@ -64,14 +64,14 @@ I built a staff activity log with PostgreSQL row-level security to keep each res
 - **[MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74)** · Detected silence at both ends of audio clips using a configurable threshold, with 30 test cases.
 - **[Zor #27](https://github.com/ishaanvaish06/Zor/pull/27)** · Fixed sliced byte arrays and error propagation when loading WebAssembly modules. Added 4 tests.
 - **[ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7)** · Returned HTTP 400 for invalid inputs and resolved Gemini keys per request. Added 7 tests.
-- **[SIH26 #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [#3](https://github.com/Parth4210/SIH26-prototype/pull/3)** · Batched SQLAlchemy lookups and collected telemetry concurrently. PR #3 reapplied the change from #1.
+- **[SIH26 PR #1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [PR #4](https://github.com/Parth4210/SIH26-prototype/pull/4)** · Batched SQLAlchemy lookups and collected telemetry concurrently.
 - **[Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1)** · Documented installation, data collection and the recognition workflow.
 - **[Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1)** · Improved the Pygame interface and wrote setup instructions.
 
-The 15 external merges represent 14 distinct changes as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
+These 14 merged changes span 12 external repositories as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
 
 <p align="center">
-  <a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/open-source-link.svg" alt="Explore my portfolio’s open-source section"></a>
+  <a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/open-source-link.svg" alt="Explore contributions"></a>
 </p>
 
 </details>
