@@ -109,7 +109,7 @@ Built Silent Co-Driver with Team EDTA, combining driver radio analysis, digital 
 | Project | Description | Technologies |
 |:---|:---|:---|
 | 🏎️ **[Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype)** | AI-assisted motorsport telemetry and driver radio analysis. | Python, Gemini, Node.js, React |
-| 🏆 **[Lumina](https://github.com/Icey067/Lumina)** | AI-powered campus lost-and-found platform with intelligent matching. | TypeScript, Firebase, Gemini |
+| 🏆 **[Lumina](https://github.com/Icey067/Lumina)** | AI-powered campus lost-and-found platform with intelligent matching. [Merged PR #1](https://github.com/Icey067/Lumina/pull/1): open-source readiness, Firebase security rules and documentation. | TypeScript, Firebase, Gemini |
 | 📊 **[TrackShift](https://icey-portfolio.vercel.app/projects/trackshift)** | Motorsport analytics, tire degradation modelling and pit-window prediction. | Python, FastF1, FastAPI |
 | 🧠 **[SkillScopia](https://icey-portfolio.vercel.app/projects/skillscopia)** | Career preparation platform with local LLM resume analysis. | Python, Ollama, PostgreSQL |
 | ✂️ **[Clipclean](https://github.com/Icey067/Clipclean)** | Local-only desktop text processing that preserves document structure. | Python |
