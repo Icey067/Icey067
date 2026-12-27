@@ -126,10 +126,11 @@ Built Silent Co-Driver with Team EDTA, combining driver radio analysis, digital 
 
 ## 🌍 Open Source Contributions
 
-**14 merged external pull requests across 11 repositories** (13 distinct changes, including documentation). [GitHub's complete merged PR history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) includes the two merged PRs in my own portfolio repository as well. The two overlapping SIH26 telemetry PRs are counted as one distinct change. Verified December 26, 2026.
+**15 merged external pull requests across 12 repositories** (14 distinct changes, including documentation). [GitHub's complete merged PR history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) includes three merged PRs in my own repositories (Portfolio and Lumina) as well. The two overlapping SIH26 telemetry PRs are counted as one distinct change. Verified December 27, 2026.
 
 | Repository | Contribution | Status |
 |:---|:---|:---:|
+| [Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) | Prevented schedule data loss using pre-validation, MongoDB transactions and per-teacher serialization; 8 regression tests passed. Requires replica-set MongoDB. | 🟣 Merged |
 | [PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) | Modelled `contextlib.suppress` in static control-flow graphs with import-provenance and conservative fallback; 131 regression cases. | 🟣 Merged |
 | [DineOS #93](https://github.com/bhav-17/DineOS/pull/93) | Added owner-only, tenant-scoped staff audit-log access with API, RLS policy and UI; 16 unit tests and 5 API integration tests. | 🟣 Merged |
 | [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved lead data on partial CSV imports, enforced tenant-specific blocked domains, and added 15 regression tests. | 🟣 Merged |
