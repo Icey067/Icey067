@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" role="img" aria-labelledby="title desc">
+<title id="title">Aaditya Nath · Icey067</title>
+<desc id="desc">Backend and ML systems. Sentinel model evaluation, 80.69% recall and 25.73% precision. Open to remote internships.</desc>
+<style>
+text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:16px;fill:#e2eaf4}
+.dim{fill:#99acc3}.blue{fill:#6db9ff}.mint{fill:#65e4b3}.lav{fill:#caa2fc}.gold{fill:#f7c87a}.strong{font-weight:700}.small{font-size:14px}
+@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1.12s step-end infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+ <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#4379ae"/><stop offset=".57" stop-color="#24364f"/><stop offset="1" stop-color="#4397a5"/></linearGradient>
+ <linearGradient id="bar"><stop stop-color="#4b90ef"/><stop offset="1" stop-color="#71d8ff"/></linearGradient>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#0e1723"/><stop offset="1" stop-color="#090e16"/></linearGradient>
+</defs>
+<style>
+@keyframes reveal{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@keyframes load{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.row{animation:reveal .28s ease-out backwards}.meter{transform-box:fill-box;transform-origin:left center;animation:load 1.05s cubic-bezier(.2,.75,.25,1) backwards}
+</style>
+<rect x="1" y="1" width="898" height="370" rx="13" fill="url(#bg)" stroke="url(#rim)" stroke-width="2"/>
+<path d="M2 45H898" stroke="#26374a"/>
+<circle cx="26" cy="24" r="5.4" fill="#fc7065"/><circle cx="45" cy="24" r="5.4" fill="#ffc65e"/><circle cx="64" cy="24" r="5.4" fill="#4fce80"/>
+<text x="450" y="29" text-anchor="middle" class="dim small">icey@sentinel  —  ~/profile</text>
+<g fill="none" stroke="#829ab3" stroke-width="1.5"><circle cx="813" cy="18" r="2.4"/><circle cx="813" cy="30" r="2.4"/><circle cx="823" cy="18" r="2.4"/><path d="M813 20v8m10-8q0 5-10 5"/></g>
+<text x="833" y="29" class="dim small">main</text>
+<g transform="translate(0 -34)">
+<g class="row" style="animation-delay:0.12s"><text x="26" y="111" class="mint">[+]</text><text x="76" y="111">identity</text><text x="218" y="111" class="strong">Aaditya Nath<tspan class="dim" font-weight="400">&#160;&#160;/&#160;&#160;Backend engineering + ML systems</tspan></text></g>
+<g class="row" style="animation-delay:0.26s"><text x="26" y="140" class="mint">[+]</text><text x="76" y="140">services</text><text x="218" y="140" class="dim">Python · FastAPI · Django · PostgreSQL · Redis</text></g>
+<g class="row" style="animation-delay:0.4s"><text x="26" y="169" class="mint">[+]</text><text x="76" y="169">inference</text><text x="218" y="169" class="dim">PyTorch · ONNX Runtime · MLflow</text></g>
+<g class="row" style="animation-delay:0.54s"><text x="26" y="198" class="mint">[+]</text><text x="76" y="198">clients</text><text x="218" y="198" class="dim">TypeScript · React · Kotlin · Jetpack Compose</text></g>
+<g class="row" style="animation-delay:.75s">
+ <text x="26" y="235" class="blue">[~]</text><text x="76" y="235">sentinel</text><text x="218" y="235" class="blue">model evaluation<tspan class="dim">&#160;&#160;/&#160;&#160;held-out transactions</tspan></text>
+</g>
+<g class="row" style="animation-delay:0.86s">
+<path d="M89 244v27m0 -13h12" stroke="#486682" fill="none"/>
+<text x="113" y="263" class="dim">recall</text>
+<rect x="218" y="252" width="556" height="10" rx="5" fill="#213044"/>
+<rect class="meter" x="218" y="252" width="448.64" height="10" rx="5" fill="url(#bar)" style="animation-delay:0.89s"/>
+<text x="868" y="263" text-anchor="end" class="blue">80.69%</text></g>
+<g class="row" style="animation-delay:0.97s">
+<path d="M89 271v14m0 0h12" stroke="#486682" fill="none"/>
+<text x="113" y="290" class="dim">precision</text>
+<rect x="218" y="279" width="556" height="10" rx="5" fill="#213044"/>
+<rect class="meter" x="218" y="279" width="143.06" height="10" rx="5" fill="url(#bar)" style="animation-delay:1s"/>
+<text x="868" y="290" text-anchor="end" class="blue">25.73%</text></g>
+<g class="row" style="animation-delay:1.14s"><text x="26" y="326" class="lav">[*]</text><text x="76" y="326">status</text><text x="218" y="326" class="mint">Remote internships · Open to Summer 2027 roles</text></g>
+<path d="M26 349H874" stroke="#213043" stroke-dasharray="4 5"/>
+<g class="row" style="animation-delay:1.37s"><text x="26" y="381" class="blue strong">icey@github<tspan class="dim">&#160;~&#160;</tspan><tspan class="mint">$</tspan></text><rect x="180" y="367" width="9" height="17" rx="1" class="cursor" fill="#81c7ff"/></g>
+</g>
+</svg>
