@@ -70,6 +70,10 @@ I built a staff activity log with PostgreSQL row-level security to keep each res
 
 The 15 external merges represent 14 distinct changes as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
 
+<p align="center">
+  <a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/open-source-link.svg" alt="Explore my portfolio’s open-source section"></a>
+</p>
+
 </details>
 
 ## `~/` Tools I use
