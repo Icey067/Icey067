@@ -1,101 +1,92 @@
-<div align="center">
-
-<h3><code>icey@github ~ $ ./boot.sh</code></h3>
-
-<img src="./assets/boot.svg" width="100%" alt="Aaditya Nath · Backend engineering and ML systems · Python, FastAPI, Django, PostgreSQL, Redis, PyTorch, ONNX Runtime, TypeScript and Kotlin. Open to remote and Summer 2027 internships." />
-
-<p>
-  <a href="https://icey-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
-  <a href="https://icey-portfolio.vercel.app/Aaditya-Nath-Resume.pdf"><strong>Résumé</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/icey07/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
-  <a href="mailto:aaditya006nath@gmail.com"><strong>Email</strong></a>
+<p align="center">
+  <picture><source media="(max-width: 760px)" srcset="./assets/hero-sm.svg"><img src="./assets/hero.svg" width="100%" alt="Aaditya Nath · Python backend and ML systems · SRM Delhi-NCR, class of 2028 · Open to remote internships"></picture>
 </p>
 
-<h3><code>icey@github ~ $ whoami</code></h3>
+<p align="center">
+  <a href="https://icey-portfolio.vercel.app/"><picture><source media="(max-width: 760px)" srcset="./assets/portfolio-sm.svg"><img src="./assets/portfolio.svg" alt="Portfolio"></picture></a>&nbsp;<a href="https://icey-portfolio.vercel.app/Aaditya-Nath-Resume.pdf"><picture><source media="(max-width: 760px)" srcset="./assets/resume-sm.svg"><img src="./assets/resume.svg" alt="Résumé"></picture></a>
+  <a href="https://www.linkedin.com/in/icey07/"><picture><source media="(max-width: 760px)" srcset="./assets/linkedin-sm.svg"><img src="./assets/linkedin.svg" alt="LinkedIn"></picture></a>&nbsp;<a href="mailto:aaditya006nath@gmail.com"><picture><source media="(max-width: 760px)" srcset="./assets/email-sm.svg"><img src="./assets/email.svg" alt="Email"></picture></a>
+</p>
 
-<img src="./assets/identity.svg" width="100%" alt="Aaditya Nath (Icey067) · New Delhi, India · B.Tech in Computer Science (AI and Data Science), SRM University Delhi-NCR, class of 2028. A pixel-art sports car overlooks a mountain lake." />
+I'm **Aaditya**, a computer science student at SRM University, Delhi-NCR, graduating in 2028. I build Python APIs and ML systems. I like tracking down what happens when two writes race, a model gets an unexpected input, or a service slows down under load.
 
-</div>
+## `~/` Featured projects
 
-I'm **Aaditya**. I build Python APIs and ML systems. I like figuring out what happens when two writes race, a model gets an unexpected input, or a service slows down under load.
+### [Sentinel](https://github.com/Icey067/realtime-mlops-anomaly-detection) · Transaction anomaly detection
 
-I also work on motorsport software. My teammates and I built a prototype that pairs race radio with simulated telemetry. In TrackShift, I explore how tyre wear changes the best time to pit.
+I trained a PyTorch autoencoder and served the quantized model through FastAPI and ONNX Runtime. A Redis Streams consumer checks incoming events, isolates malformed messages and monitors feature drift.
 
-### `icey@github ~ $ cat upstream.log`
+<picture><source media="(max-width: 760px)" srcset="./assets/metrics-sm.svg"><img src="./assets/metrics.svg" width="100%" alt="Local load test of 542.8 requests per second at 2.09 ms p95 latency. Held-out ROC-AUC 0.9377, recall 80.69%, precision 25.73%."></picture>
 
-<a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/merges.svg" width="100%" alt="15 merged pull requests in 12 external repositories as of December 27, 2026. One mint square per merged PR." /></a>
+At this threshold, Sentinel caught about **81% of fraud cases**. Only **one in four alerts** corresponded to fraud, so reducing false positives is the next challenge. [Explore the evaluation and architecture →](https://icey-portfolio.vercel.app/projects/sentinel)
 
-**Selected contributions**
+### [Lumina](https://github.com/Icey067/Lumina) · Campus lost and found
 
-- **[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571)** · A failed write could erase a teacher's schedule. I validated the replacement first, wrapped the writes in a MongoDB transaction and serialized updates for the same teacher. Eight regression tests cover rollback and concurrent writes.
-- **[PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251)** · I taught a Python control-flow analyzer how `contextlib.suppress` handles exceptions and failed assertions. If an import may have been replaced, the analyzer keeps the possible exception path. The regression suite covers 131 cases.
-- **[DineOS #93](https://github.com/bhav-17/DineOS/pull/93)** · I built an audit log that lets restaurant owners review staff actions. Queries and PostgreSQL row-level security isolate each restaurant's records. I added 16 unit tests and 5 API integration tests.
+My teammates and I built Lumina to match lost items with reports using photos, descriptions and map pins. Team EDTA won **1st place at GDG TechSprint 2026** at SRM Delhi-NCR.
+
+[Project walkthrough](https://icey-portfolio.vercel.app/projects/lumina) · [Firebase rules and documentation](https://github.com/Icey067/Lumina/pull/1)
+
+### [Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype) · Motorsport analytics
+
+Our [pit-wall prototype](https://icey-portfolio.vercel.app/projects/silent-co-driver) combines race radio, Gemini analysis and simulated telemetry. Team EDTA placed **4th among 15 finalists** at the AI Race Month GrandPrix Finals after a qualifying round with over 200 teams judged.
 
 <details>
-<summary><strong>See the other 12 merged PRs</strong></summary>
+<summary><strong>Five more projects</strong> · TrackShift, SkillScopia, Clipclean, KOrunner and Focus Monitor</summary>
 
-| Repository | What changed |
-|:---|:---|
-| [LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902) | Preserved stored fields on partial CSV re-imports and enforced each organization's domain blocklist. Added 15 tests. |
-| [Smart Link #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) and [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144) | Validated Flask request bodies and IDs, then aligned chart dates and handled missing totals. Added 8 and 10 tests respectively. |
-| [fullstack-audit-skill #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86) | Fixed multiline frontmatter parsing and package filtering. Added checks for SARIF reports and local links across 32 regression cases. |
-| [MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74) | Detected silence at both ends of audio clips using a configurable threshold, with 30 test cases. |
-| [Zor #27](https://github.com/ishaanvaish06/Zor/pull/27) | Fixed sliced byte arrays and error propagation when loading WebAssembly modules. Added 4 tests. |
-| [ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7) | Returned HTTP 400 for invalid inputs and resolved Gemini keys per request. Added 7 tests. |
-| [SIH26 #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [#3](https://github.com/Parth4210/SIH26-prototype/pull/3) | Batched SQLAlchemy lookups and collected telemetry concurrently. PR #3 reapplied the change from #1. |
-| [Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1) | Documented installation, data collection and the recognition workflow. |
-| [Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1) | Improved the Pygame interface and wrote setup instructions. |
+- **[TrackShift](https://icey-portfolio.vercel.app/projects/trackshift)** · Models tyre degradation and estimates pit windows from lap data.
+- **[SkillScopia](https://icey-portfolio.vercel.app/projects/skillscopia)** · Runs local interview practice with Ollama and streams feedback over WebSockets.
+- **[Clipclean](https://github.com/Icey067/Clipclean)** · Cleans pasted text locally while preserving lists, tables and code.
+- **[KOrunner](https://github.com/Icey067/KOrunner-Android)** · Runs an Android game loop with custom collision detection in Kotlin.
+- **[Focus Monitor](https://github.com/Icey067/Focus-Monitor)** · Experiments with attention estimation using OpenCV and MediaPipe.
 
-As of December 27, 2026, the 15 external merges represent 14 distinct changes. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
+[All project case studies →](https://icey-portfolio.vercel.app/projects)
 
 </details>
 
-### `icey@github ~ $ cat sentinel/README.md`
+## `~/` Open source
 
-**[Sentinel](https://github.com/Icey067/realtime-mlops-anomaly-detection)** detects unusual transactions. I trained a PyTorch autoencoder and served the quantized model through FastAPI and ONNX Runtime. A separate Redis Streams consumer checks incoming events, isolates malformed messages and monitors feature drift.
+<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="15 merged pull requests in 12 external repositories as of December 27, 2026. One mint square per merged PR."></picture></a>
 
-| Local HTTP load test | Held-out model evaluation |
-|:---|:---|
-| **542.8 requests/s** · **2.09 ms** p95 latency | **0.9377** ROC-AUC · **80.69%** recall · **25.73%** precision |
+**[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) · Concurrent writes**<br>
+A failed update could erase a teacher’s schedule. I validated replacements before saving, wrapped writes in a MongoDB transaction and serialized updates for each teacher. Eight tests cover rollback and concurrency.
 
-The precision figure is the trade-off. At this threshold, roughly one in four flagged transactions was fraudulent. [See the evaluation and architecture](https://icey-portfolio.vercel.app/projects/sentinel).
+**[PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) · Python control flow**<br>
+I updated the analyzer to track exceptions and failed assertions through `contextlib.suppress`. It keeps the possible exception path when an import may have been replaced. The regression suite covers 131 cases.
 
-### `icey@github ~ $ ls projects/`
+**[DineOS #93](https://github.com/bhav-17/DineOS/pull/93) · Audit logs**<br>
+I built a staff activity log with PostgreSQL row-level security to keep each restaurant’s records separate. I added 16 unit tests and 5 API integration tests.
 
-| Project | What it does |
-|:---|:---|
-| [Lumina](https://github.com/Icey067/Lumina) | Matches campus lost-and-found reports using photos, descriptions and map pins. [Firebase rules and documentation](https://github.com/Icey067/Lumina/pull/1). |
-| [Silent Co-Driver](https://github.com/Icey067/Silent-Co-Driver-Prototype) | Combines radio audio features, Gemini analysis and simulated race telemetry in a pit-wall dashboard. |
-| [TrackShift](https://icey-portfolio.vercel.app/projects/trackshift) | Models tyre degradation and estimates pit windows from lap data. |
-| [SkillScopia](https://icey-portfolio.vercel.app/projects/skillscopia) | Runs local interview practice with Ollama and streams feedback over WebSockets. |
-| [Clipclean](https://github.com/Icey067/Clipclean) | Cleans pasted text locally while preserving lists, tables and code. |
-| [KOrunner](https://github.com/Icey067/KOrunner-Android) | Runs an Android game loop with custom collision detection in Kotlin. |
-| [Focus Monitor](https://github.com/Icey067/Focus-Monitor) | Experiments with attention estimation using OpenCV and MediaPipe. |
+<details>
+<summary><strong>View the other 12 merged pull requests</strong></summary>
 
-[All project case studies ↗](https://icey-portfolio.vercel.app/projects)
+- **[LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902)** · Preserved stored fields on partial CSV re-imports and enforced each organization's domain blocklist. Added 15 tests.
+- **[Smart Link #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) and [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144)** · Validated Flask request bodies and IDs, then aligned chart dates and handled missing totals. Added 8 and 10 tests respectively.
+- **[fullstack-audit-skill #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86)** · Fixed multiline frontmatter parsing and package filtering. Added checks for SARIF reports and local links across 32 regression cases.
+- **[MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74)** · Detected silence at both ends of audio clips using a configurable threshold, with 30 test cases.
+- **[Zor #27](https://github.com/ishaanvaish06/Zor/pull/27)** · Fixed sliced byte arrays and error propagation when loading WebAssembly modules. Added 4 tests.
+- **[ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7)** · Returned HTTP 400 for invalid inputs and resolved Gemini keys per request. Added 7 tests.
+- **[SIH26 #4](https://github.com/Parth4210/SIH26-prototype/pull/4), [#1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [#3](https://github.com/Parth4210/SIH26-prototype/pull/3)** · Batched SQLAlchemy lookups and collected telemetry concurrently. PR #3 reapplied the change from #1.
+- **[Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1)** · Documented installation, data collection and the recognition workflow.
+- **[Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1)** · Improved the Pygame interface and wrote setup instructions.
 
-### `icey@github ~ $ tail -n 2 results.log`
+The 15 external merges represent 14 distinct changes as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
 
-- **1st place · GDG TechSprint 2026** — Team EDTA won with [Lumina](https://icey-portfolio.vercel.app/projects/lumina) at SRM University, Delhi-NCR.
-- **4th of 15 finalists · AI Race Month GrandPrix Finals** — Team EDTA built [Silent Co-Driver](https://icey-portfolio.vercel.app/projects/silent-co-driver) and advanced from a qualifying round with over 200 teams judged.
+</details>
 
-### `icey@github ~ $ cat stack.toml`
+## `~/` Tools I use
 
-```toml
-languages = ["Python", "TypeScript", "JavaScript", "Kotlin", "C++", "SQL", "Bash"]
-backend   = ["FastAPI", "Django", "Flask", "Node.js", "Express", "SQLAlchemy"]
-data      = ["PostgreSQL", "Redis Streams", "MongoDB", "SQLite", "Firebase"]
-ml        = ["PyTorch", "ONNX Runtime", "MLflow", "scikit-learn", "OpenCV"]
-clients   = ["React", "Next.js", "Tailwind CSS", "Android SDK", "Jetpack Compose"]
-tooling   = ["GitHub Actions", "Docker", "Linux", "pytest", "Prometheus", "Grafana"]
-```
+- **Languages** · Python, TypeScript, JavaScript, Kotlin, C++, SQL, Bash
+- **Backend** · FastAPI, Django, Flask, Node.js, Express, SQLAlchemy
+- **Data** · PostgreSQL, Redis Streams, MongoDB, SQLite, Firebase
+- **Machine learning** · PyTorch, ONNX Runtime, MLflow, scikit-learn, OpenCV
+- **Web and mobile** · React, Next.js, Tailwind CSS, Android SDK, Jetpack Compose
+- **Testing and operations** · pytest, Docker, Linux, GitHub Actions, Prometheus, Grafana
 
-<div align="center">
+---
 
-<h3><code>icey@github ~ $ ./connect.sh</code></h3>
+<p align="center"><strong>Open to remote and Summer 2027 internships</strong><br>
+Backend engineering · ML systems · Applied AI</p>
 
-Open to remote and Summer 2027 internships in backend engineering, ML systems and applied AI.
-
-<a href="mailto:aaditya006nath@gmail.com"><strong>Get in touch</strong></a> &nbsp; / &nbsp; <a href="https://icey-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp; / &nbsp; <a href="https://icey-portfolio.vercel.app/Aaditya-Nath-Resume.pdf"><strong>Résumé</strong></a>
-
-</div>
+<p align="center">
+  <a href="https://icey-portfolio.vercel.app/"><picture><source media="(max-width: 760px)" srcset="./assets/portfolio-sm.svg"><img src="./assets/portfolio.svg" alt="Portfolio"></picture></a>&nbsp;<a href="https://icey-portfolio.vercel.app/Aaditya-Nath-Resume.pdf"><picture><source media="(max-width: 760px)" srcset="./assets/resume-sm.svg"><img src="./assets/resume.svg" alt="Résumé"></picture></a>
+  <a href="https://www.linkedin.com/in/icey07/"><picture><source media="(max-width: 760px)" srcset="./assets/linkedin-sm.svg"><img src="./assets/linkedin.svg" alt="LinkedIn"></picture></a>&nbsp;<a href="mailto:aaditya006nath@gmail.com"><picture><source media="(max-width: 760px)" srcset="./assets/email-sm.svg"><img src="./assets/email.svg" alt="Email"></picture></a>
+</p>

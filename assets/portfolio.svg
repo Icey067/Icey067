@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="54" viewBox="0 0 152 54"><title>Portfolio</title>
+<rect x="3" y="4" width="146" height="46" rx="9" fill="#112a43" stroke="#71bcff" stroke-opacity=".66" stroke-width="1.25"/>
+<g transform="translate(23.25 17) scale(0.84)" fill="none" stroke="#71bcff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="53.25" y="32.6" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="16" fill="#f4f8ff">Portfolio</text></svg>
