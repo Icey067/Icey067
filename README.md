@@ -42,9 +42,13 @@ I built the Express backend, Librosa audio processing and Gemini integration for
 
 </details>
 
+## `~/` Team projects
+
+**[SIH26 PR #1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [PR #4](https://github.com/Parth4210/SIH26-prototype/pull/4)** · Batched SQLAlchemy lookups and collected telemetry concurrently.
+
 ## `~/` Open source
 
-<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="14 merged changes across 12 external repositories as of December 27, 2026. One mint square per merged change."></picture></a>
+<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="12 merged changes across 11 external repositories as of December 27, 2026. One mint square per merged change."></picture></a>
 
 **[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) · Concurrent writes**<br>
 A failed update could erase a teacher’s schedule. I validated replacements before saving, wrapped writes in a MongoDB transaction and serialized updates for each teacher. Eight tests cover rollback and concurrency.
@@ -56,7 +60,7 @@ I updated the analyzer to track exceptions and failed assertions through `contex
 I built a staff activity log with PostgreSQL row-level security to keep each restaurant’s records separate. I added 16 unit tests and 5 API integration tests.
 
 <details>
-<summary><strong>View the other 11 merged changes</strong></summary>
+<summary><strong>View the other 9 merged changes</strong></summary>
 
 - **[LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902)** · Preserved stored fields on partial CSV re-imports and enforced each organization's domain blocklist. Added 15 tests.
 - **[Smart Link #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) and [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144)** · Validated Flask request bodies and IDs, then aligned chart dates and handled missing totals. Added 8 and 10 tests respectively.
@@ -64,11 +68,10 @@ I built a staff activity log with PostgreSQL row-level security to keep each res
 - **[MDC-Audit #74](https://github.com/likhitha827/MDC-Audit/pull/74)** · Detected silence at both ends of audio clips using a configurable threshold, with 30 test cases.
 - **[Zor #27](https://github.com/ishaanvaish06/Zor/pull/27)** · Fixed sliced byte arrays and error propagation when loading WebAssembly modules. Added 4 tests.
 - **[ResumeBuilder #7](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/7)** · Returned HTTP 400 for invalid inputs and resolved Gemini keys per request. Added 7 tests.
-- **[SIH26 PR #1](https://github.com/Parth4210/SIH26-prototype/pull/1) and [PR #4](https://github.com/Parth4210/SIH26-prototype/pull/4)** · Batched SQLAlchemy lookups and collected telemetry concurrently.
 - **[Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1)** · Documented installation, data collection and the recognition workflow.
 - **[Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1)** · Improved the Pygame interface and wrote setup instructions.
 
-These 14 merged changes span 12 external repositories as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
+These 12 merged changes span 11 external repositories as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
 
 <p align="center">
   <a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/open-source-link.svg" alt="Explore contributions"></a>
