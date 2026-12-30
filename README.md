@@ -9,6 +9,13 @@
 
 I'm **Aaditya**, a computer science student at SRM University, Delhi-NCR, graduating in 2028. I build Python APIs and ML systems. I like tracking down what happens when two writes race, a model gets an unexpected input, or a service slows down under load.
 
+## `~/` Open source maintainership
+
+**Open Source Maintainer · December 2026 – Present**
+
+- **[fullstack-audit](https://github.com/Kuldeeep18/fullstack-audit-skill)** — AI coding-agent tooling for web application audits and development. Improved CI validation, packaging, frontmatter parsing, SARIF and local file checks in [PR #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86), with 32 regression tests.
+- **[NextHire AI](https://github.com/Kuldeeep18/NextHireAi)** — Flask-based career intelligence project for résumé analysis, role matching and interview preparation. Supporting repository maintenance and ongoing development.
+
 ## `~/` Featured projects
 
 ### [Sentinel](https://github.com/Icey067/realtime-mlops-anomaly-detection) · Transaction anomaly detection
