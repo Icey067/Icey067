@@ -51,7 +51,7 @@ I built the Express backend, Librosa audio processing and Gemini integration for
 
 ## `~/` Open source
 
-<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="21 merged changes across 17 external repositories as of January 2, 2027. One mint square per merged change."></picture></a>
+<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm-2027-01-02.svg"><img src="./assets/merges-2027-01-02.svg" width="100%" alt="21 merged changes across 17 external repositories as of January 2, 2027. One mint square per merged change."></picture></a>
 
 **[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) · Concurrent writes**<br>
 A failed update could erase a teacher’s schedule. I validated replacements before saving, wrapped writes in a MongoDB transaction and serialized updates for each teacher. Eight tests cover rollback and concurrency.
