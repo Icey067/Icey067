@@ -51,7 +51,7 @@ I built the Express backend, Librosa audio processing and Gemini integration for
 
 ## `~/` Open source
 
-<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="20 merged changes across 17 external repositories as of January 1, 2027. One mint square per merged change."></picture></a>
+<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="21 merged changes across 17 external repositories as of January 2, 2027. One mint square per merged change."></picture></a>
 
 **[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) · Concurrent writes**<br>
 A failed update could erase a teacher’s schedule. I validated replacements before saving, wrapped writes in a MongoDB transaction and serialized updates for each teacher. Eight tests cover rollback and concurrency.
@@ -66,8 +66,9 @@ I built handover notes for restaurant teams. Managers can acknowledge and resolv
 I built a staff activity log with PostgreSQL row-level security to keep each restaurant’s records separate. I added 16 unit tests and 5 API integration tests.
 
 <details>
-<summary><strong>View the other 16 merged changes</strong></summary>
+<summary><strong>View the other 17 merged changes</strong></summary>
 
+- **[ViLok #402](https://github.com/sazid63/ViLok/pull/402)** · Compared exact histogram boundary and outlier policies, and added Rust tests for count conservation across 8,403 datasets.
 - **[GrowthSent #103](https://github.com/kunalraha-ai/GrowthSent/pull/103)** · Kept the card visible, preserved genuine zero values and added a keyboard-accessible retry that reloads storage alone.
 - **[ViLok #336](https://github.com/sazid63/ViLok/pull/336)** · Added previous-match navigation, Shift+Enter and a current/total counter with an explicit no-match state.
 - **[AI-Context-Companion #194](https://github.com/vib3withsimran/AI-Context-Companion/pull/194)** · Limited versioning to the merge target so the remaining files retain their order and metadata.
@@ -83,7 +84,7 @@ I built a staff activity log with PostgreSQL row-level security to keep each res
 - **[Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1)** · Documented installation, data collection and the recognition workflow.
 - **[Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1)** · Improved the Pygame interface and wrote setup instructions.
 
-These 20 merged changes span 17 external repositories as of January 1, 2027. I count PRs with file changes and exclude one empty reapplication. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
+These 21 merged changes span 17 external repositories as of January 2, 2027. I count PRs with file changes and exclude one empty reapplication. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
 
 <p align="center">
   <a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/open-source-link.svg" alt="Explore contributions"></a>
