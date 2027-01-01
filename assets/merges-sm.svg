@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="348" height="173" viewBox="0 0 348 173" role="img" aria-labelledby="title desc">
-<title id="title">20 merged changes across 17 external repositories</title>
-<desc id="desc">A pixel snake moves through a grid with one mint square for every merged change as of January 1, 2027.</desc>
+<title id="title">21 merged changes across 17 external repositories</title>
+<desc id="desc">A pixel snake moves through a grid with one mint square for every merged change as of January 2, 2027.</desc>
 <style>
 text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:16px;fill:#e2eaf4}
 .dim{fill:#bdcce1}.blue{fill:#6db9ff}.mint{fill:#65e4b3}.lav{fill:#caa2fc}.gold{fill:#f7c87a}.strong{font-weight:700}.small{font-size:14px}
@@ -60,8 +60,8 @@ text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",
 .body{animation:slither 11s steps(1,end) infinite,life 11s linear infinite}
 </style>
 <rect x="1" y="1" width="346" height="171" rx="12" stroke="#304760" stroke-width="2" fill="#0b111b"/>
-<text x="174" y="34" text-anchor="middle" style="font-size:19px" class="mint strong">20 merged changes</text>
-<text x="174" y="62" text-anchor="middle" class="dim">17 repositories · 1 Jan 2027</text>
+<text x="174" y="34" text-anchor="middle" style="font-size:19px" class="mint strong">21 merged changes</text>
+<text x="174" y="62" text-anchor="middle" class="dim">17 repositories · 2 Jan 2027</text>
 <g transform="translate(17 84) scale(.60) translate(-348 -21)"><defs><pattern id="grid" patternUnits="userSpaceOnUse" x="348" y="21" width="17" height="17"><rect width="13" height="13" rx="2.5" fill="#1a283b"/></pattern></defs>
 <rect x="348" y="21" width="527" height="119" fill="url(#grid)"/>
 <rect x="416" y="55" width="13" height="13" rx="3" fill="#63e5b3"/>
@@ -84,6 +84,7 @@ text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",
 <rect x="569" y="123" width="13" height="13" rx="3" fill="#63e5b3"/>
 <rect x="688" y="38" width="13" height="13" rx="3" fill="#63e5b3"/>
 <rect x="790" y="106" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="858" y="123" width="13" height="13" rx="3" fill="#63e5b3"/>
 <g class="body" style="animation-delay:-0.0000s" transform="translate(348 106)"><rect width="13" height="13" rx="3" fill="#335892"/></g>
 <g class="body" style="animation-delay:-0.2153s" transform="translate(365 106)"><rect width="13" height="13" rx="3" fill="#4077c7"/></g>
 <g class="body" style="animation-delay:-0.4306s" transform="translate(382 106)"><rect width="13" height="13" rx="3" fill="#5498f8"/></g>
