@@ -51,7 +51,7 @@ I built the Express backend, Librosa audio processing and Gemini integration for
 
 ## `~/` Open source
 
-<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="14 merged changes across 12 external repositories as of December 27, 2026. One mint square per merged change."></picture></a>
+<a href="https://icey-portfolio.vercel.app/opensource"><picture><source media="(max-width: 760px)" srcset="./assets/merges-sm.svg"><img src="./assets/merges.svg" width="100%" alt="20 merged changes across 17 external repositories as of January 1, 2027. One mint square per merged change."></picture></a>
 
 **[Smart Attendance #571](https://github.com/nem-web/smart-attendance/pull/571) · Concurrent writes**<br>
 A failed update could erase a teacher’s schedule. I validated replacements before saving, wrapped writes in a MongoDB transaction and serialized updates for each teacher. Eight tests cover rollback and concurrency.
@@ -59,12 +59,20 @@ A failed update could erase a teacher’s schedule. I validated replacements bef
 **[PyCode Intelligence #251](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/251) · Python control flow**<br>
 I updated the analyzer to track exceptions and failed assertions through `contextlib.suppress`. It keeps the possible exception path when an import may have been replaced. The regression suite covers 131 cases.
 
+**[DineOS #183](https://github.com/bhav-17/DineOS/pull/183) · Shift handovers**<br>
+I built handover notes for restaurant teams. Managers can acknowledge and resolve each note, and simultaneous updates preserve the first person’s acknowledgement.
+
 **[DineOS #93](https://github.com/bhav-17/DineOS/pull/93) · Audit logs**<br>
 I built a staff activity log with PostgreSQL row-level security to keep each restaurant’s records separate. I added 16 unit tests and 5 API integration tests.
 
 <details>
-<summary><strong>View the other 11 merged changes</strong></summary>
+<summary><strong>View the other 16 merged changes</strong></summary>
 
+- **[GrowthSent #103](https://github.com/kunalraha-ai/GrowthSent/pull/103)** · Kept the card visible, preserved genuine zero values and added a keyboard-accessible retry that reloads storage alone.
+- **[ViLok #336](https://github.com/sazid63/ViLok/pull/336)** · Added previous-match navigation, Shift+Enter and a current/total counter with an explicit no-match state.
+- **[AI-Context-Companion #194](https://github.com/vib3withsimran/AI-Context-Companion/pull/194)** · Limited versioning to the merge target so the remaining files retain their order and metadata.
+- **[Annapurna #480](https://github.com/ShashankS1011/Annapurna/pull/480)** · Tested ingredient and nutrition scaling when the requested serving count is zero or negative, including invalid base counts.
+- **[wirecheck #525](https://github.com/NAMAN-VERMA-02/wirecheck/pull/525)** · Extended WC201 to check calls to single-assignment lambdas and skip ambiguous reassignments.
 - **[LeadOrbit #902](https://github.com/Kuldeeep18/LeadOrbit/pull/902)** · Preserved stored fields on partial CSV re-imports and enforced each organization's domain blocklist. Added 15 tests.
 - **[Smart Link #104](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/104) and [#144](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/144)** · Validated Flask request bodies and IDs, then aligned chart dates and handled missing totals. Added 8 and 10 tests respectively.
 - **[fullstack-audit-skill #86](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/86)** · Fixed multiline frontmatter parsing and package filtering. Added checks for SARIF reports and local links across 32 regression cases.
@@ -75,7 +83,7 @@ I built a staff activity log with PostgreSQL row-level security to keep each res
 - **[Face Security System #1](https://github.com/radheybansal06/Face-Security-System/pull/1)** · Documented installation, data collection and the recognition workflow.
 - **[Grin #1](https://github.com/ObstructiveParty72/Grin/pull/1)** · Improved the Pygame interface and wrote setup instructions.
 
-These 14 merged changes span 12 external repositories as of December 27, 2026. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
+These 20 merged changes span 17 external repositories as of January 1, 2027. I count PRs with file changes and exclude one empty reapplication. [Full merged history](https://github.com/search?q=author%3AIcey067+is%3Apr+is%3Amerged&type=pullrequests) also includes PRs in my own repositories.
 
 <p align="center">
   <a href="https://icey-portfolio.vercel.app/opensource"><img src="./assets/open-source-link.svg" alt="Explore contributions"></a>

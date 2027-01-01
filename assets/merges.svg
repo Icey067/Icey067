@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-labelledby="title desc">
-<title id="title">14 merged changes across 12 external repositories</title>
-<desc id="desc">A pixel snake moves through a grid with one mint square for every merged change as of December 27, 2026.</desc>
+<title id="title">20 merged changes across 17 external repositories</title>
+<desc id="desc">A pixel snake moves through a grid with one mint square for every merged change as of January 1, 2027.</desc>
 <style>
 text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:16px;fill:#e2eaf4}
 .dim{fill:#99acc3}.blue{fill:#6db9ff}.mint{fill:#65e4b3}.lav{fill:#caa2fc}.gold{fill:#f7c87a}.strong{font-weight:700}.small{font-size:14px}
@@ -60,9 +60,9 @@ text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",
 .body{animation:slither 11s steps(1,end) infinite,life 11s linear infinite}
 </style>
 <rect x="1" y="1" width="898" height="154" rx="12" stroke="#304760" stroke-width="1.5" fill="#0b111b"/>
-<text class="mint strong" x="25" y="51" style="font-size:28px">14</text><text x="77" y="48">merged changes</text>
-<text class="blue strong" x="25" y="94" style="font-size:28px">12</text><text x="77" y="91">external repositories</text>
-<text x="26" y="131" class="dim small">snapshot · 27 Dec 2026</text>
+<text class="mint strong" x="25" y="51" style="font-size:28px">20</text><text x="77" y="48">merged changes</text>
+<text class="blue strong" x="25" y="94" style="font-size:28px">17</text><text x="77" y="91">external repositories</text>
+<text x="26" y="131" class="dim small">snapshot · 1 Jan 2027</text>
 <path stroke="#24364a" d="M311 21v114"/>
 <defs><pattern id="grid" patternUnits="userSpaceOnUse" x="348" y="21" width="17" height="17"><rect width="13" height="13" rx="2.5" fill="#1a283b"/></pattern></defs>
 <rect x="348" y="21" width="527" height="119" fill="url(#grid)"/>
@@ -80,6 +80,12 @@ text{font-family:"SFMono-Regular",Consolas,"Liberation Mono","DejaVu Sans Mono",
 <rect x="773" y="55" width="13" height="13" rx="3" fill="#63e5b3"/>
 <rect x="824" y="55" width="13" height="13" rx="3" fill="#63e5b3"/>
 <rect x="841" y="89" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="365" y="38" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="433" y="106" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="501" y="21" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="569" y="123" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="688" y="38" width="13" height="13" rx="3" fill="#63e5b3"/>
+<rect x="790" y="106" width="13" height="13" rx="3" fill="#63e5b3"/>
 <g class="body" style="animation-delay:-0.0000s" transform="translate(348 106)"><rect width="13" height="13" rx="3" fill="#335892"/></g>
 <g class="body" style="animation-delay:-0.2153s" transform="translate(365 106)"><rect width="13" height="13" rx="3" fill="#4077c7"/></g>
 <g class="body" style="animation-delay:-0.4306s" transform="translate(382 106)"><rect width="13" height="13" rx="3" fill="#5498f8"/></g>
